@@ -1,0 +1,23 @@
+#include <vector>
+#include <iostream>
+using namespace std;
+
+int mainDiagonalSum(const int a[][100], int n){
+    int sum=0;
+    for( int i=0; i<n; i++){
+        sum +=a[i][i];
+    }
+    return sum;
+}
+
+int main() {
+    int n;
+    cin>>n;
+    static int a[100][100];
+    for( int i=0; i<n; i++)
+        for( int j=0; j<n; j++)
+            cin>>a[i][j];
+            
+    cout<<mainDiagonalSum(a, n)<<endl;
+    return 0;
+}
